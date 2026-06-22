@@ -1,0 +1,40 @@
+0 verbose cli D:\node.js\node.exe D:\node.js\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.11.0
+2 info using node@v25.8.1
+3 silly config load:file:D:\node.js\node_modules\npm\npmrc
+4 silly config load:file:D:\project\js\.npmrc
+5 silly config load:file:C:\Users\asus\.npmrc
+6 silly config load:file:D:\project\js\MyIdea\word2LateX\frontend\你的安装路径\node_global\etc\npmrc
+7 verbose title npm init vite
+8 verbose argv "init" "vite"
+9 verbose logfile logs-max:10 dir:D:\project\js\MyIdea\word2LateX\frontend\你的安装路径\node_cache\_logs\2026-06-20T12_53_50_575Z-
+10 verbose logfile D:\project\js\MyIdea\word2LateX\frontend\你的安装路径\node_cache\_logs\2026-06-20T12_53_50_575Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 http fetch GET 200 https://registry.npmjs.org/create-vite 2749ms (cache miss)
+14 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+15 http fetch GET 200 https://registry.npmjs.org/npm 5594ms
+16 silly idealTree buildDeps
+17 silly fetch manifest create-vite@9.0.7
+18 silly packumentCache full:https://registry.npmjs.org/create-vite cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/create-vite 956ms (cache miss)
+20 silly packumentCache full:https://registry.npmjs.org/create-vite set size:undefined disposed:false
+21 silly placeDep ROOT create-vite@9.0.7 OK for:  want: 9.0.7
+22 silly reify moves {}
+23 silly audit bulk request { 'create-vite': [ '9.0.7' ] }
+24 http cache create-vite@https://registry.npmjs.org/create-vite/-/create-vite-9.0.7.tgz 0ms (cache hit)
+25 silly tarball no local data for create-vite@https://registry.npmjs.org/create-vite/-/create-vite-9.0.7.tgz. Extracting by manifest.
+26 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 391ms
+27 silly audit report {}
+28 http fetch GET 200 https://registry.npmjs.org/create-vite/-/create-vite-9.0.7.tgz 1686ms (cache miss)
+29 verbose cwd D:\project\js\MyIdea\word2LateX\frontend
+30 verbose os Windows_NT 10.0.22631
+31 verbose node v25.8.1
+32 verbose npm  v11.11.0
+33 notice
+33 notice New [33mminor[39m version of npm available! [33m11.11.0[39m -> [34m11.17.0[39m
+33 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.17.0[39m
+33 notice To update run: [4mnpm install -g npm@11.17.0[24m
+33 notice  { force: true, Symbol(proc-log.meta): true }
+34 verbose exit 0
+35 info ok

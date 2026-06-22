@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-gold-50: #fafafa;
+  --color-gold-100: #f5f5f5;
+  --color-gold-200: #e5e5e5;
+  --color-gold-300: #d4d4d4;
+  --color-gold-400: #fafafa;
+  --color-gold-500: #ffffff;
+  --color-gold-600: #e5e5e5;
+  --color-gold-700: #d4d4d4;
+  --color-gold-800: #a3a3a3;
+  --color-gold-900: #737373;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: #0a0a0b;
+  --foreground: #f5f5f4;
+  --card: #111113;
+  --card-foreground: #f5f5f4;
+  --popover: #111113;
+  --popover-foreground: #f5f5f4;
+  --primary: #ffffff;
+  --primary-foreground: #0a0a0b;
+  --secondary: #1a1a1d;
+  --secondary-foreground: #e7e5e4;
+  --muted: #1a1a1d;
+  --muted-foreground: #a8a29e;
+  --accent: #1f1f23;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --border: #2a2a2e;
+  --input: #2a2a2e;
+  --ring: #ffffff;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.docx-preview-container .docx-wrapper {
+  background: #ffffff;
+  padding: 16px;
+}
+
+.docx-preview-container .docx-wrapper > section.docx {
+  box-shadow: none;
+  margin-bottom: 0;
+}
+
+.docx-preview-container .docx-wrapper section.docx p,
+.docx-preview-container .docx-wrapper section.docx span,
+.docx-preview-container .docx-wrapper section.docx td,
+.docx-preview-container .docx-wrapper section.docx li {
+  line-height: var(--docx-line-height, 1.6) !important;
+  font-size: var(--docx-font-size, 12pt) !important;
+  letter-spacing: var(--docx-letter-spacing, 0) !important;
+}
+
+.docx-preview-container .docx-wrapper section.docx p {
+  margin-bottom: var(--docx-paragraph-spacing, 6px) !important;
+}
+
+.latex-preview-host {
+  color: #111;
+  background: #fff;
+}
+
+.latex-preview-host .body {
+  margin: 0 auto;
+}
+
+.latex-preview-host .body p,
+.latex-preview-host p {
+  margin-bottom: var(--latex-paragraph-spacing, 6pt);
+}

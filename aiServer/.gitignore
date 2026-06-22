@@ -1,0 +1,13 @@
+/dist
+/node_modules
+/build
+/outputs
+.env
+.env.local
+*.log
+.DS_Store
+.env
+node_modules/
+你的安装路径/
+.env.local
+dist/
